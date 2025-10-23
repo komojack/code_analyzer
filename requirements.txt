@@ -1,0 +1,54 @@
+# 代码解析助手依赖包
+
+# 核心依赖
+lazyllm>=0.1.0
+gradio>=4.0.0
+
+# 代码解析相关
+ast-tools>=0.1.0
+
+# 文件处理
+pathlib2>=2.3.0
+
+# 可选依赖 - 用于更高级的代码分析
+# 取消注释以启用相应功能
+
+# Python代码分析增强
+# astroid>=2.15.0
+# pylint>=2.17.0
+# flake8>=6.0.0
+# black>=23.0.0
+
+# JavaScript/TypeScript分析
+# esprima>=4.0.1
+
+# 其他语言支持
+# tree-sitter>=0.20.0
+# tree-sitter-python>=0.20.0
+# tree-sitter-javascript>=0.20.0
+
+# 安全分析
+# bandit>=1.7.0
+# safety>=2.3.0
+
+# 性能分析
+# py-spy>=0.3.0
+# memory-profiler>=0.60.0
+
+# 文档生成
+# sphinx>=6.0.0
+# mkdocs>=1.4.0
+
+# 代码质量检查
+# mypy>=1.0.0
+# pycodestyle>=2.10.0
+# pydocstyle>=6.3.0
+
+# 数据处理
+# pandas>=1.5.0
+# numpy>=1.24.0
+
+# 图形化分析（可选）
+# matplotlib>=3.6.0
+# networkx>=3.0.0
+# graphviz>=0.20.0
